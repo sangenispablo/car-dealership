@@ -1,0 +1,15 @@
+info:
+  name: deleteModel
+  type: http
+  seq: 1
+
+http:
+  method: DELETE
+  url: http://localhost:3000/models/5982d099-e702-498e-9669-f3e804bc804c
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
